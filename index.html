@@ -1,63 +1,88 @@
-https://github.com/sujaydeshmukh0022-cyber/Nivo-website-.git<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b0d12">
-  <title>NIVO — Smart Deals. Trusted Phones.</title>
-  <meta name="description" content="Explore carefully checked pre-owned smartphones with NIVO in Chalisgaon.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="NIVO — Buy and sell pre-owned smartphones in Chalisgaon and nearby areas.">
+  <title>NIVO FOR CHALISGAON — Smart Deals. Trusted Phones.</title>
+  <style>
+    :root{--bg:#070b14;--panel:#0e1626;--muted:#aab6ca;--text:#f5f8ff;--blue:#19c8ff;--blue2:#087bff;--line:#1c3550}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#070b14ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:28px;font-weight:900;letter-spacing:2px}.logo span{color:var(--blue)}
+    .navlinks{display:flex;gap:25px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--blue)}
+    .tag{display:inline-block;color:var(--blue);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+    .hero{padding:85px 0 70px;display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:center}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-3px;margin:18px 0}h1 em{font-style:normal;color:var(--blue);text-shadow:0 0 28px #19c8ff55}
+    .lead{max-width:570px;color:var(--muted);font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:13px 20px;border-radius:10px;font-weight:800;background:linear-gradient(110deg,var(--blue),var(--blue2));color:#00111b;box-shadow:0 0 22px #078dff40;transition:.2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 0 30px #19c8ff75}.btn.secondary{background:transparent;color:var(--text);border:1px solid #167eae;box-shadow:none}
+    .hero-card{background:radial-gradient(circle at 75% 20%,#0c4165 0,#12243a 35%,#0c1422 75%);border:1px solid #17618b;border-radius:25px;padding:28px;min-height:300px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 70px #008dff20}
+    .phone{font-size:100px;text-align:center;line-height:1.2;filter:drop-shadow(0 0 18px #19c8ff55)}.hero-card small{color:#b7c9df}.hero-card strong{font-size:24px}
+    section{padding:65px 0;border-top:1px solid var(--line)}h2{font-size:clamp(30px,4vw,43px);line-height:1.1;margin:10px 0 14px;letter-spacing:-1px}
+    .sub{color:var(--muted);max-width:650px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+    .card{background:linear-gradient(145deg,#101d30,#0b1220);border:1px solid #1b3854;border-radius:17px;padding:22px;transition:.2s}
+    .card:hover{border-color:var(--blue);transform:translateY(-3px);box-shadow:0 10px 30px #008dff16}
+    .card .symbol{font-size:30px}.card h3{margin:10px 0 5px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .step b{color:var(--blue);font-size:13px;letter-spacing:1px}
+    .sellbox{background:linear-gradient(120deg,#0c2940,#101a2b);border:1px solid #17618b;border-radius:22px;padding:32px;display:flex;justify-content:space-between;gap:25px;align-items:center;box-shadow:0 15px 45px #008dff12}
+    .sellbox p{color:#c2d1e4;max-width:600px}.contact{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+    footer{padding:30px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:750px){.hero{grid-template-columns:1fr;padding-top:60px}.hero-card{min-height:230px}.grid{grid-template-columns:1fr}.navlinks{gap:12px;font-size:12px}.logo{font-size:24px}.sellbox{display:block}h1{letter-spacing:-2px}}
+  </style>
 </head>
 <body>
-  <div class="topline">A smarter way to buy your next phone <span>·</span> Chalisgaon & nearby</div>
-  <header class="nav wrap">
-    <a class="brand" href="#" aria-label="NIVO home">nivo<span>.</span></a>
-    <nav><a href="#phones">Browse phones</a><a href="#why">Why NIVO</a><a href="#sell">Sell your phone</a></nav>
-    <a class="nav-cta" href="#contact">Talk to us <span>↗</span></a>
-    <button class="menu" aria-label="Open menu" onclick="document.body.classList.toggle('menu-open')">☰</button>
-  </header>
-
-  <main>
-    <section class="hero wrap">
-      <div class="hero-copy">
-        <div class="eyebrow"><i></i> PRE-OWNED. RE-IMAGINED.</div>
-        <h1>Good phones.<br><em>Better</em> decisions.</h1>
-        <p class="lead">Find a phone you’ll love, at a price that makes sense. A more thoughtful way to buy and sell smartphones.</p>
-        <div class="hero-actions"><a class="button primary" href="#phones">Explore phones <span>↗</span></a><a class="text-link" href="#sell">Have a phone to sell? <span>→</span></a></div>
-        <div class="proof"><div class="avatars"><b>N</b><b>✓</b><b>♥</b></div><span>Local support. Clear details. No guesswork.</span></div>
-      </div>
-      <div class="hero-art">
-        <div class="glow"></div>
-        <div class="phone phone-back"><div class="camera"><i></i><i></i><i></i></div></div>
-        <div class="phone phone-front"><div class="screen"><div class="screen-island"></div><div class="screen-word">NIVO<span>.</span></div><div class="screen-line"></div><small>SMARTER CHOICE</small></div></div>
-        <div class="float-tag"><span class="check">✓</span><div><b>Checked with care</b><small>Details that matter</small></div></div>
-        <div class="art-caption">THE NEXT<br>GOOD THING.</div>
-      </div>
-    </section>
-
-    <section class="ticker"><div>SMARTER BUYING <b>✳</b> TRUSTED LOCAL SUPPORT <b>✳</b> GREAT-VALUE PHONES <b>✳</b> SMARTER BUYING <b>✳</b> TRUSTED LOCAL SUPPORT <b>✳</b></div></section>
-
-    <section class="section wrap" id="phones">
-      <div class="section-head"><div><div class="eyebrow">FIND YOUR NEXT PHONE</div><h2>Good things, <em>up close.</em></h2></div><a class="text-link" href="#contact">Need a specific model? <span>↗</span></a></div>
-      <div class="filters"><button class="filter active" data-filter="all">All phones</button><button class="filter" data-filter="apple">Apple</button><button class="filter" data-filter="samsung">Samsung</button><button class="filter" data-filter="other">Other brands</button></div>
-      <div class="product-grid" id="productGrid">
-        <article class="product" data-brand="apple"><div class="product-visual visual-iphone"><span class="condition">EXAMPLE LISTING</span><div class="device iphone"><div class="lens l1"></div><div class="lens l2"></div><div class="lens l3"></div><div class="flash"></div></div></div><div class="product-info"><div class="product-brand">APPLE</div><h3>iPhone 13</h3><p>Pre-owned smartphone</p><div class="product-bottom"><span class="price">Ask for price</span><a href="#contact">Enquire ↗</a></div></div></article>
-        <article class="product" data-brand="samsung"><div class="product-visual visual-samsung"><span class="condition">EXAMPLE LISTING</span><div class="device samsung"><div class="s-lens"></div><div class="s-lens"></div><div class="s-lens"></div></div></div><div class="product-info"><div class="product-brand">SAMSUNG</div><h3>Galaxy S Series</h3><p>Pre-owned smartphone</p><div class="product-bottom"><span class="price">Ask for price</span><a href="#contact">Enquire ↗</a></div></div></article>
-        <article class="product" data-brand="other"><div class="product-visual visual-android"><span class="condition">EXAMPLE LISTING</span><div class="device android"><div class="a-camera"></div><div class="a-camera"></div><div class="a-camera"></div></div></div><div class="product-info"><div class="product-brand">OTHER BRANDS</div><h3>Android phones</h3><p>Explore available models</p><div class="product-bottom"><span class="price">Ask for price</span><a href="#contact">Enquire ↗</a></div></div></article>
-      </div>
-      <p class="demo-note">These are design examples, not confirmed stock. Actual models, condition and prices will be added after inventory is confirmed.</p>
-    </section>
-
-    <section class="trust" id="why"><div class="wrap trust-inner"><div><div class="eyebrow">THE NIVO WAY</div><h2>Buying used should<br>feel <em>brand new.</em></h2><p class="trust-lead">A phone is a big part of your day. We believe choosing one should feel simple, clear and comfortable.</p></div><div class="trust-points"><div class="trust-point"><span>01</span><div><h3>Clear condition details</h3><p>Know the phone’s condition and key details before you decide.</p></div></div><div class="trust-point"><span>02</span><div><h3>Honest conversations</h3><p>Ask questions and get straightforward answers from a local seller.</p></div></div><div class="trust-point"><span>03</span><div><h3>Local support</h3><p>Personal assistance for customers in Chalisgaon and nearby areas.</p></div></div></div></div></section>
-
-    <section class="sell wrap" id="sell"><div class="sell-card"><div><div class="eyebrow">READY FOR AN UPGRADE?</div><h2>Your old phone<br>has <em>new value.</em></h2><p>Thinking of selling your smartphone? Tell us the model and condition. We’ll help you take the next step.</p><a class="button light" href="#contact">Sell your phone <span>↗</span></a></div><div class="sell-mark">N<span>.</span></div></div></section>
-
-    <section class="contact wrap" id="contact"><div><div class="eyebrow">LET’S TALK TECH</div><h2>Looking for<br>something <em>specific?</em></h2><p>Tell us what you’re looking for. We’ll help you check availability and details.</p></div><div class="contact-box"><div class="contact-icon">↗</div><h3>Talk to NIVO</h3><p>For availability, pricing and selling enquiries.</p><a class="button primary" href="mailto:hello@nivo.example?subject=NIVO%20Enquiry">Send an enquiry <span>↗</span></a><small>Temporary demo contact link — replace with your official WhatsApp number or email before publishing.</small></div></section>
-  </main>
-  <footer><div class="wrap footer-inner"><a class="brand" href="#">nivo<span>.</span></a><span>Smart Deals. Trusted Phones.</span><span>© 2027 NIVO · Chalisgaon, Maharashtra</span></div></footer>
-  <script src="script.js"></script>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#">NIVO<span>.</span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#how">How it works</a><a href="#buy">Buy</a><a href="#sell">Sell</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap hero">
+    <div>
+      <div class="tag">NIVO FOR CHALISGAON</div>
+      <h1>Smart deals.<br><em>Trusted phones.</em></h1>
+      <p class="lead">A simpler way to buy and sell pre-owned smartphones. Local service for Chalisgaon and nearby villages, with clear details and friendly support.</p>
+      <div class="actions"><a class="btn" href="#buy">Explore phones</a><a class="btn secondary" href="#sell">Sell your phone</a></div>
+    </div>
+    <div class="hero-card">
+      <div><span class="tag">LOCAL PHONE MARKET</span><div class="phone">📱</div></div>
+      <div><strong>Good phones. Better decisions.</strong><br><small>Chalisgaon · Maharashtra</small></div>
+    </div>
+  </div>
+  <section id="buy"><div class="wrap">
+    <div class="tag">BUY WITH CONFIDENCE</div><h2>Find your next phone.</h2>
+    <p class="sub">Browse available phones and ask us for current stock, price, condition, and details before you decide. Listings will be added here as they become available.</p>
+    <div class="grid">
+      <article class="card"><div class="symbol">🔍</div><h3>Clear details</h3><p>Ask for model, storage, condition, battery and any known issues.</p></article>
+      <article class="card"><div class="symbol">🤝</div><h3>Local support</h3><p>Connect with NIVO for help around Chalisgaon and nearby areas.</p></article>
+      <article class="card"><div class="symbol">📦</div><h3>Easy coordination</h3><p>Discuss availability, meeting or delivery arrangements before confirming.</p></article>
+    </div>
+  </div></section>
+  <section id="how"><div class="wrap">
+    <div class="tag">SIMPLE PROCESS</div><h2>How NIVO works.</h2>
+    <div class="grid">
+      <article class="card step"><b>STEP 01</b><h3>Choose or enquire</h3><p>Tell us which phone you are looking for, or share the phone you want to sell.</p></article>
+      <article class="card step"><b>STEP 02</b><h3>Check the details</h3><p>Ask questions and review the phone's condition and price before deciding.</p></article>
+      <article class="card step"><b>STEP 03</b><h3>Connect locally</h3><p>Coordinate directly with NIVO for the next steps in Chalisgaon and nearby areas.</p></article>
+    </div>
+  </div></section>
+  <section id="sell"><div class="wrap sellbox">
+    <div><div class="tag">SELL YOUR PHONE</div><h2>Give your old phone a new owner.</h2><p>Thinking of upgrading? Share your phone model, storage, condition and a few photos. NIVO will help you start an enquiry.</p></div>
+    <a class="btn" href="#contact">Start an enquiry</a>
+  </div></section>
+  <section id="contact"><div class="wrap">
+    <div class="tag">GET IN TOUCH</div><h2>Let's talk phones.</h2>
+    <p class="sub">For buying, selling or general enquiries, contact NIVO. Our WhatsApp contact will be added here soon.</p>
+    <div class="contact"><a class="btn" href="mailto:hello@nivo.example?subject=NIVO%20Enquiry">Email enquiry</a></div>
+    <p class="sub" style="font-size:12px;margin-top:14px">Note: Replace the temporary email link with your official contact before promoting the website.</p>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2027 NIVO · Chalisgaon, Maharashtra</span><span>Smart Deals. Trusted Phones.</span></div></footer>
 </body>
 </html>
